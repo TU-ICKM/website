@@ -4,9 +4,12 @@ How this website handles personal data.
 
 ## Responsible for data protection
 
-The Chair of ICKM, as named in the [imprint](/imprint/).
-
-> Placeholder: Name and postal address of the Chair follow here once they are confirmed.
+Tereza Raquel Merlo, Ph.D.\
+Chair of ICKM\
+College of Information, University of North Texas\
+1155 Union Circle #311068\
+Denton, TX 76203-5017\
+USA
 
 ## Contact for data protection
 

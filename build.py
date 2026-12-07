@@ -682,7 +682,8 @@ def people_body(from_dir):
         cards = []
         for person in g.get("person", []):
             name = person.get("name", "")
-            initials = "".join(w[0] for w in name.replace("Dr. ", "").split()[:2]).upper() if name else ""
+            words = name.replace("Dr. ", "").split()
+            initials = (words[0][0] + (words[-1][0] if len(words) > 1 else "")).upper() if words else ""
             sub = ", ".join(x for x in (person.get("affiliation", ""), person.get("country", "")) if x)
             name_html = esc(name) if name else '<span class="tba">Name follows</span>'
             if name and person.get("url"):
